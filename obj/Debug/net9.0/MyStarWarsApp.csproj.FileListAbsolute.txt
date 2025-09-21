@@ -1,0 +1,14 @@
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\bin\Debug\net9.0\MyStarWarsApp.exe
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\bin\Debug\net9.0\MyStarWarsApp.deps.json
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\bin\Debug\net9.0\MyStarWarsApp.runtimeconfig.json
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\bin\Debug\net9.0\MyStarWarsApp.dll
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\bin\Debug\net9.0\MyStarWarsApp.pdb
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\obj\Debug\net9.0\MyStarWarsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\obj\Debug\net9.0\MyStarWarsApp.AssemblyInfoInputs.cache
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\obj\Debug\net9.0\MyStarWarsApp.AssemblyInfo.cs
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\obj\Debug\net9.0\MyStarWarsApp.csproj.CoreCompileInputs.cache
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\obj\Debug\net9.0\MyStarWarsApp.dll
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\obj\Debug\net9.0\refint\MyStarWarsApp.dll
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\obj\Debug\net9.0\MyStarWarsApp.pdb
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\obj\Debug\net9.0\MyStarWarsApp.genruntimeconfig.cache
+C:\Users\Laptop\MyFirstApp\MyStarWarsApp\obj\Debug\net9.0\ref\MyStarWarsApp.dll

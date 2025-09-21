@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyStarWarsApp", "MyStarWarsApp.csproj", "{81F046B3-2D8A-CFA5-47B5-D0240986238D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81F046B3-2D8A-CFA5-47B5-D0240986238D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81F046B3-2D8A-CFA5-47B5-D0240986238D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81F046B3-2D8A-CFA5-47B5-D0240986238D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81F046B3-2D8A-CFA5-47B5-D0240986238D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EB51C658-804D-4FE3-8471-D5A4A798D23E}
+	EndGlobalSection
+EndGlobal
